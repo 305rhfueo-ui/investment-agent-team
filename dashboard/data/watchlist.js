@@ -1,5 +1,5 @@
 window.WATCHLIST_DATA = {
-  "generated": "2026-11-21",
+  "generated": "2026-11-24",
   "items": [
     {
       "ticker": "SNDK",
@@ -28,13 +28,13 @@ window.WATCHLIST_DATA = {
       "status": "broke_down",
       "flag": "⚠️ 50일선 -5% 이탈 — 추세 붕괴 위험(감시 재검토)",
       "ta": {
-        "price": 424.39,
-        "ma50": 553.1,
-        "distMA50": -23.27,
+        "price": 453.46,
+        "ma50": 552.3,
+        "distMA50": -17.9,
         "resistance": 469.22,
         "brokeResistance": false,
-        "trend": "down",
-        "summary": "AMD $424.39 · 고점대비 -35.55% 되돌림 · 50일선 대비 -23.27% · 200일선 아래(-1.26%) · 저항 $469.22 미돌파 · 확장(1.56) · 월봉10MA 아래(매도규칙 주의) · 추세 down"
+        "trend": "mixed",
+        "summary": "AMD $453.46 · 고점대비 -31.14% 되돌림 · 50일선 대비 -17.9% · 200일선 위(5.21%) · 저항 $469.22 미돌파 · 확장(1.42) · 월봉10MA 아래(매도규칙 주의) · 추세 mixed"
       }
     },
     {
@@ -46,13 +46,13 @@ window.WATCHLIST_DATA = {
       "status": "broke_down",
       "flag": "⚠️ 50일선 -5% 이탈 — 추세 붕괴 위험(감시 재검토)",
       "ta": {
-        "price": 594.51,
-        "ma50": 912.26,
-        "distMA50": -34.83,
+        "price": 707.7,
+        "ma50": 907.94,
+        "distMA50": -22.05,
         "resistance": 818.67,
         "brokeResistance": false,
         "trend": "down",
-        "summary": "MU $594.51 · 고점대비 -52.63% 되돌림 · 50일선 대비 -34.83% · 200일선 아래(-23.05%) · 저항 $818.67 미돌파 · 확장(1.04) · 월봉10MA 아래(매도규칙 주의) · 추세 down"
+        "summary": "MU $707.7 · 고점대비 -43.61% 되돌림 · 50일선 대비 -22.05% · 200일선 아래(-8.58%) · 저항 $818.67 미돌파 · 확장(1) · 월봉10MA 아래(매도규칙 주의) · 추세 down"
       }
     }
   ]
