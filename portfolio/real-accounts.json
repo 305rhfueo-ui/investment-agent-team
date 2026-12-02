@@ -3,7 +3,7 @@
     "currency": "KRW",
     "last_synced": "2026-07-12",
     "note": "사장님 계좌 캡쳐 수치를 정본으로 함(환율·수수료 반영). 매수/매도 보고 시 갱신.",
-    "last_price_update": "2026-12-01"
+    "last_price_update": "2026-12-02"
   },
   "accounts": {
     "long": {
@@ -20,70 +20,70 @@
           "name": "마이크론",
           "shares": 30,
           "buy_krw": 22899318,
-          "eval_krw": 31157698,
-          "pnl_pct": 36.06,
+          "eval_krw": 33059082,
+          "pnl_pct": 44.37,
           "entry_date": "2025-06",
-          "last_price_usd": 690.46
+          "last_price_usd": 732.595
         },
         {
           "ticker": "TSLA",
           "name": "테슬라",
           "shares": 34,
           "buy_krw": 14399443,
-          "eval_krw": 21159314,
-          "pnl_pct": 46.95,
+          "eval_krw": 21713191,
+          "pnl_pct": 50.79,
           "entry_date": null,
-          "last_price_usd": 413.73
+          "last_price_usd": 424.56
         },
         {
           "ticker": "TER",
           "name": "테라다인",
           "shares": 12,
           "buy_krw": 7962257,
-          "eval_krw": 4270724,
-          "pnl_pct": -46.36,
+          "eval_krw": 4428484,
+          "pnl_pct": -44.38,
           "entry_date": null,
-          "last_price_usd": 236.6
+          "last_price_usd": 245.34
         },
         {
           "ticker": "KLAC",
           "name": "KLA",
           "shares": 15,
           "buy_krw": 6513261,
-          "eval_krw": 3293522,
-          "pnl_pct": -49.43,
+          "eval_krw": 3368882,
+          "pnl_pct": -48.28,
           "entry_date": null,
-          "last_price_usd": 145.97
+          "last_price_usd": 149.31
         },
         {
           "ticker": "IBM",
           "name": "IBM",
           "shares": 11,
           "buy_krw": 4967748,
-          "eval_krw": 4057794,
-          "pnl_pct": -18.32,
+          "eval_krw": 4175438,
+          "pnl_pct": -15.95,
           "entry_date": null,
-          "last_price_usd": 245.24
+          "last_price_usd": 252.35
         },
         {
           "ticker": "AMAT",
           "name": "어플라이드 머티어리얼즈",
           "shares": 4,
           "buy_krw": 4314136,
-          "eval_krw": 1995354,
-          "pnl_pct": -53.75,
+          "eval_krw": 2022249,
+          "pnl_pct": -53.13,
           "entry_date": null,
-          "last_price_usd": 331.63
+          "last_price_usd": 336.1
         },
         {
           "ticker": "INTC",
           "name": "인텔",
           "shares": 10,
           "buy_krw": 2117011,
-          "eval_krw": 890484,
-          "pnl_pct": -57.94,
+          "eval_krw": 917860,
+          "pnl_pct": -56.64,
           "entry_date": null,
-          "last_price_usd": 59.2
+          "last_price_usd": 61.02
         }
       ]
     },
