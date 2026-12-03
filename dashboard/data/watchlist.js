@@ -1,5 +1,5 @@
 window.WATCHLIST_DATA = {
-  "generated": "2026-12-02",
+  "generated": "2026-12-03",
   "items": [
     {
       "ticker": "SNDK",
@@ -10,13 +10,13 @@ window.WATCHLIST_DATA = {
       "status": "broke_down",
       "flag": "⚠️ 50일선 -5% 이탈 — 추세 붕괴 위험(감시 재검토)",
       "ta": {
-        "price": 88.74,
-        "ma50": 168.38,
-        "distMA50": -47.3,
-        "resistance": 90.63,
+        "price": 101.12,
+        "ma50": 168.63,
+        "distMA50": -40.03,
+        "resistance": 120.63,
         "brokeResistance": false,
         "trend": "down",
-        "summary": "SNDK $88.74 · 고점대비 -69.85% 되돌림 · 50일선 대비 -47.3% · 200일선 아래(-44.81%) · 저항 $90.63 미돌파 · 약수축(0.85) · 월봉10MA 아래(매도규칙 주의) · 추세 down"
+        "summary": "SNDK $101.12 · 고점대비 -65.64% 되돌림 · 50일선 대비 -40.03% · 200일선 아래(-37.13%) · 저항 $120.63 미돌파 · 약수축(0.87) · 월봉10MA 아래(매도규칙 주의) · 추세 down"
       }
     },
     {
@@ -28,13 +28,13 @@ window.WATCHLIST_DATA = {
       "status": "broke_down",
       "flag": "⚠️ 50일선 -5% 이탈 — 추세 붕괴 위험(감시 재검토)",
       "ta": {
-        "price": 461.86,
-        "ma50": 537.02,
-        "distMA50": -14,
-        "resistance": 469.22,
+        "price": 490.43,
+        "ma50": 534.46,
+        "distMA50": -8.24,
+        "resistance": 517.35,
         "brokeResistance": false,
         "trend": "mixed",
-        "summary": "AMD $461.86 · 고점대비 -29.86% 되돌림 · 50일선 대비 -14% · 200일선 위(5.52%) · 저항 $469.22 미돌파 · 약수축(0.95) · 월봉10MA 아래(매도규칙 주의) · 추세 mixed"
+        "summary": "AMD $490.43 · 고점대비 -25.53% 되돌림 · 50일선 대비 -8.24% · 200일선 위(11.68%) · 저항 $517.35 미돌파 · 약수축(0.93) · 월봉10MA 위 · 추세 mixed"
       }
     },
     {
@@ -46,13 +46,13 @@ window.WATCHLIST_DATA = {
       "status": "broke_down",
       "flag": "⚠️ 50일선 -5% 이탈 — 추세 붕괴 위험(감시 재검토)",
       "ta": {
-        "price": 732.51,
-        "ma50": 868.84,
-        "distMA50": -15.69,
+        "price": 761.1,
+        "ma50": 862.36,
+        "distMA50": -11.74,
         "resistance": 818.67,
         "brokeResistance": false,
         "trend": "down",
-        "summary": "MU $732.51 · 고점대비 -41.63% 되돌림 · 50일선 대비 -15.69% · 200일선 아래(-6.37%) · 저항 $818.67 미돌파 · 약수축(0.94) · 월봉10MA 아래(매도규칙 주의) · 추세 down"
+        "summary": "MU $761.1 · 고점대비 -39.35% 되돌림 · 50일선 대비 -11.74% · 200일선 아래(-2.91%) · 저항 $818.67 미돌파 · 확장(1.01) · 월봉10MA 아래(매도규칙 주의) · 추세 down"
       }
     }
   ]
