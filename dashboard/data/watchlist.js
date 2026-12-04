@@ -1,5 +1,5 @@
 window.WATCHLIST_DATA = {
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "items": [
     {
       "ticker": "SNDK",
@@ -10,13 +10,13 @@ window.WATCHLIST_DATA = {
       "status": "broke_down",
       "flag": "⚠️ 50일선 -5% 이탈 — 추세 붕괴 위험(감시 재검토)",
       "ta": {
-        "price": 101.12,
-        "ma50": 168.63,
-        "distMA50": -40.03,
-        "resistance": 120.63,
+        "price": 94.39,
+        "ma50": 170.69,
+        "distMA50": -44.7,
+        "resistance": 97.2,
         "brokeResistance": false,
         "trend": "down",
-        "summary": "SNDK $101.12 · 고점대비 -65.64% 되돌림 · 50일선 대비 -40.03% · 200일선 아래(-37.13%) · 저항 $120.63 미돌파 · 약수축(0.87) · 월봉10MA 아래(매도규칙 주의) · 추세 down"
+        "summary": "SNDK $94.39 · 고점대비 -67.93% 되돌림 · 50일선 대비 -44.7% · 200일선 아래(-41.26%) · 저항 $97.2 미돌파 · 약수축(0.92) · 월봉10MA 아래(매도규칙 주의) · 추세 down"
       }
     },
     {
