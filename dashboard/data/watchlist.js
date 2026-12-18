@@ -1,5 +1,5 @@
 window.WATCHLIST_DATA = {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "items": [
     {
       "ticker": "SNDK",
@@ -34,7 +34,7 @@ window.WATCHLIST_DATA = {
         "resistance": 469.22,
         "brokeResistance": false,
         "trend": "mixed",
-        "summary": "AMD $454.45 · 고점대비 -30.99% 되돌림 · 50일선 대비 -8.92% · 200일선 위(1.16%) · 저항 $469.22 미돌파 · 수축 진행(0.67) · 월봉10MA 아래(매도규칙 주의) · 추세 mixed"
+        "summary": "AMD $454.45 · 고점대비 -30.99% 되돌림 · 50일선 대비 -8.92% · 200일선 위(1.16%) · 저항 $469.22 미돌파 · 수축 진행(0.67) · 월봉10MA 위 · 추세 mixed"
       }
     },
     {

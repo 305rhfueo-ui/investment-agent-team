@@ -3,77 +3,77 @@ window.REAL_ACCOUNTS_DATA = {
     "currency": "KRW",
     "last_synced": "2026-07-12",
     "note": "사장님 계좌 캡쳐 수치를 정본으로 함(환율·수수료 반영). 매수/매도 보고 시 갱신.",
-    "last_price_update": "2026-12-17"
+    "last_price_update": "2026-12-18"
   },
   "accounts": {
     "long": {
       "name": "장기용 (장독대)",
       "emoji": "💰",
-      "current_krw": 69538708,
+      "current_krw": 73600319,
       "cash_krw": 221794,
-      "holdings_eval_krw": 69316914,
+      "holdings_eval_krw": 73378525,
       "holdings_buy_krw": 63173174,
-      "unrealized_pnl_krw": 6143740,
-      "unrealized_pnl_pct": 9.73,
+      "unrealized_pnl_krw": 10205351,
+      "unrealized_pnl_pct": 16.15,
       "baseline_krw": 87017304,
-      "since_baseline_pct": -20.09,
+      "since_baseline_pct": -15.42,
       "target_krw": 300000000,
-      "progress_pct": 23.2,
-      "remaining_krw": 230461292,
+      "progress_pct": 24.5,
+      "remaining_krw": 226399681,
       "holdings": [
         {
           "ticker": "MU",
           "name": "마이크론",
           "shares": 30,
           "buy_krw": 22899318,
-          "eval_krw": 36181576,
-          "pnl_pct": 58,
+          "eval_krw": 38799787,
+          "pnl_pct": 69.44,
           "entry_date": "2025-06",
-          "last_price_usd": 801.79,
-          "weight_pct": 52
+          "last_price_usd": 859.81,
+          "weight_pct": 52.7
         },
         {
           "ticker": "TSLA",
           "name": "테슬라",
           "shares": 34,
           "buy_krw": 14399443,
-          "eval_krw": 18593481,
-          "pnl_pct": 29.13,
+          "eval_krw": 19231232,
+          "pnl_pct": 33.56,
           "entry_date": null,
-          "last_price_usd": 363.56,
-          "weight_pct": 26.7
-        },
-        {
-          "ticker": "IBM",
-          "name": "IBM",
-          "shares": 11,
-          "buy_krw": 4967748,
-          "eval_krw": 4430580,
-          "pnl_pct": -10.81,
-          "entry_date": null,
-          "last_price_usd": 267.77,
-          "weight_pct": 6.4
+          "last_price_usd": 376.03,
+          "weight_pct": 26.1
         },
         {
           "ticker": "TER",
           "name": "테라다인",
           "shares": 12,
           "buy_krw": 7962257,
-          "eval_krw": 4290398,
-          "pnl_pct": -46.12,
+          "eval_krw": 4606460,
+          "pnl_pct": -42.15,
           "entry_date": null,
-          "last_price_usd": 237.69,
-          "weight_pct": 6.2
+          "last_price_usd": 255.2,
+          "weight_pct": 6.3
+        },
+        {
+          "ticker": "IBM",
+          "name": "IBM",
+          "shares": 11,
+          "buy_krw": 4967748,
+          "eval_krw": 4481046,
+          "pnl_pct": -9.8,
+          "entry_date": null,
+          "last_price_usd": 270.82,
+          "weight_pct": 6.1
         },
         {
           "ticker": "KLAC",
           "name": "KLA",
           "shares": 15,
           "buy_krw": 6513261,
-          "eval_krw": 3179353,
-          "pnl_pct": -51.19,
+          "eval_krw": 3413783,
+          "pnl_pct": -47.59,
           "entry_date": null,
-          "last_price_usd": 140.91,
+          "last_price_usd": 151.3,
           "weight_pct": 4.6
         },
         {
@@ -81,21 +81,21 @@ window.REAL_ACCOUNTS_DATA = {
           "name": "어플라이드 머티어리얼즈",
           "shares": 4,
           "buy_krw": 4314136,
-          "eval_krw": 1834525,
-          "pnl_pct": -57.48,
+          "eval_krw": 1964909,
+          "pnl_pct": -54.45,
           "entry_date": null,
-          "last_price_usd": 304.9,
-          "weight_pct": 2.6
+          "last_price_usd": 326.57,
+          "weight_pct": 2.7
         },
         {
           "ticker": "INTC",
           "name": "인텔",
           "shares": 10,
           "buy_krw": 2117011,
-          "eval_krw": 807001,
-          "pnl_pct": -61.88,
+          "eval_krw": 881308,
+          "pnl_pct": -58.37,
           "entry_date": null,
-          "last_price_usd": 53.65,
+          "last_price_usd": 58.59,
           "weight_pct": 1.2
         }
       ]
@@ -117,5 +117,5 @@ window.REAL_ACCOUNTS_DATA = {
       "holdings": []
     }
   },
-  "generated": "2026-12-17"
+  "generated": "2026-12-18"
 };
