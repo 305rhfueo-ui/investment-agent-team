@@ -3,88 +3,88 @@ window.REAL_ACCOUNTS_DATA = {
     "currency": "KRW",
     "last_synced": "2026-07-12",
     "note": "사장님 계좌 캡쳐 수치를 정본으로 함(환율·수수료 반영). 매수/매도 보고 시 갱신.",
-    "last_price_update": "2026-12-18"
+    "last_price_update": "2026-12-19"
   },
   "accounts": {
     "long": {
       "name": "장기용 (장독대)",
       "emoji": "💰",
-      "current_krw": 73600319,
+      "current_krw": 72041036,
       "cash_krw": 221794,
-      "holdings_eval_krw": 73378525,
+      "holdings_eval_krw": 71819242,
       "holdings_buy_krw": 63173174,
-      "unrealized_pnl_krw": 10205351,
-      "unrealized_pnl_pct": 16.15,
+      "unrealized_pnl_krw": 8646068,
+      "unrealized_pnl_pct": 13.69,
       "baseline_krw": 87017304,
-      "since_baseline_pct": -15.42,
+      "since_baseline_pct": -17.21,
       "target_krw": 300000000,
-      "progress_pct": 24.5,
-      "remaining_krw": 226399681,
+      "progress_pct": 24,
+      "remaining_krw": 227958964,
       "holdings": [
         {
           "ticker": "MU",
           "name": "마이크론",
           "shares": 30,
           "buy_krw": 22899318,
-          "eval_krw": 38799787,
-          "pnl_pct": 69.44,
+          "eval_krw": 36388254,
+          "pnl_pct": 58.91,
           "entry_date": "2025-06",
-          "last_price_usd": 859.81,
-          "weight_pct": 52.7
+          "last_price_usd": 806.37,
+          "weight_pct": 50.5
         },
         {
           "ticker": "TSLA",
           "name": "테슬라",
           "shares": 34,
           "buy_krw": 14399443,
-          "eval_krw": 19231232,
-          "pnl_pct": 33.56,
+          "eval_krw": 20116003,
+          "pnl_pct": 39.7,
           "entry_date": null,
-          "last_price_usd": 376.03,
-          "weight_pct": 26.1
-        },
-        {
-          "ticker": "TER",
-          "name": "테라다인",
-          "shares": 12,
-          "buy_krw": 7962257,
-          "eval_krw": 4606460,
-          "pnl_pct": -42.15,
-          "entry_date": null,
-          "last_price_usd": 255.2,
-          "weight_pct": 6.3
+          "last_price_usd": 393.33,
+          "weight_pct": 27.9
         },
         {
           "ticker": "IBM",
           "name": "IBM",
           "shares": 11,
           "buy_krw": 4967748,
-          "eval_krw": 4481046,
-          "pnl_pct": -9.8,
+          "eval_krw": 4576352,
+          "pnl_pct": -7.88,
           "entry_date": null,
-          "last_price_usd": 270.82,
-          "weight_pct": 6.1
+          "last_price_usd": 276.58,
+          "weight_pct": 6.4
+        },
+        {
+          "ticker": "TER",
+          "name": "테라다인",
+          "shares": 12,
+          "buy_krw": 7962257,
+          "eval_krw": 4431010,
+          "pnl_pct": -44.35,
+          "entry_date": null,
+          "last_price_usd": 245.48,
+          "weight_pct": 6.2
         },
         {
           "ticker": "KLAC",
           "name": "KLA",
           "shares": 15,
           "buy_krw": 6513261,
-          "eval_krw": 3413783,
-          "pnl_pct": -47.59,
+          "eval_krw": 3448079,
+          "pnl_pct": -47.06,
           "entry_date": null,
-          "last_price_usd": 151.3,
-          "weight_pct": 4.6
+          "last_price_usd": 152.82,
+          "weight_pct": 4.8
         },
         {
           "ticker": "AMAT",
           "name": "어플라이드 머티어리얼즈",
           "shares": 4,
           "buy_krw": 4314136,
-          "eval_krw": 1964909,
-          "pnl_pct": -54.45,
+          "eval_krw": 1975077,
+          "pnl_pct": -54.22,
           "entry_date": null,
-          "last_price_usd": 326.57,
+          "last_price_usd": 328.26,
           "weight_pct": 2.7
         },
         {
@@ -92,10 +92,10 @@ window.REAL_ACCOUNTS_DATA = {
           "name": "인텔",
           "shares": 10,
           "buy_krw": 2117011,
-          "eval_krw": 881308,
-          "pnl_pct": -58.37,
+          "eval_krw": 884467,
+          "pnl_pct": -58.22,
           "entry_date": null,
-          "last_price_usd": 58.59,
+          "last_price_usd": 58.8,
           "weight_pct": 1.2
         }
       ]
@@ -117,5 +117,5 @@ window.REAL_ACCOUNTS_DATA = {
       "holdings": []
     }
   },
-  "generated": "2026-12-18"
+  "generated": "2026-12-19"
 };
