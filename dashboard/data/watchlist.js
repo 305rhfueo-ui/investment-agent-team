@@ -1,5 +1,5 @@
 window.WATCHLIST_DATA = {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "items": [
     {
       "ticker": "SNDK",
