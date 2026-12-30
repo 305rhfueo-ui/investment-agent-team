@@ -3,66 +3,66 @@ window.REAL_ACCOUNTS_DATA = {
     "currency": "KRW",
     "last_synced": "2026-07-12",
     "note": "사장님 계좌 캡쳐 수치를 정본으로 함(환율·수수료 반영). 매수/매도 보고 시 갱신.",
-    "last_price_update": "2026-12-29"
+    "last_price_update": "2026-12-30"
   },
   "accounts": {
     "long": {
       "name": "장기용 (장독대)",
       "emoji": "💰",
-      "current_krw": 68315722,
+      "current_krw": 66506786,
       "cash_krw": 221794,
-      "holdings_eval_krw": 68093928,
+      "holdings_eval_krw": 66284992,
       "holdings_buy_krw": 63173174,
-      "unrealized_pnl_krw": 4920754,
-      "unrealized_pnl_pct": 7.79,
+      "unrealized_pnl_krw": 3111818,
+      "unrealized_pnl_pct": 4.93,
       "baseline_krw": 87017304,
-      "since_baseline_pct": -21.49,
+      "since_baseline_pct": -23.57,
       "target_krw": 300000000,
-      "progress_pct": 22.8,
-      "remaining_krw": 231684278,
+      "progress_pct": 22.2,
+      "remaining_krw": 233493214,
       "holdings": [
         {
           "ticker": "MU",
           "name": "마이크론",
           "shares": 30,
           "buy_krw": 22899318,
-          "eval_krw": 33675729,
-          "pnl_pct": 47.06,
+          "eval_krw": 32145506,
+          "pnl_pct": 40.38,
           "entry_date": "2025-06",
-          "last_price_usd": 746.26,
-          "weight_pct": 49.3
+          "last_price_usd": 712.35,
+          "weight_pct": 48.3
         },
         {
           "ticker": "TSLA",
           "name": "테슬라",
           "shares": 34,
           "buy_krw": 14399443,
-          "eval_krw": 19732433,
-          "pnl_pct": 37.04,
+          "eval_krw": 19651116,
+          "pnl_pct": 36.47,
           "entry_date": null,
-          "last_price_usd": 385.83,
-          "weight_pct": 28.9
+          "last_price_usd": 384.24,
+          "weight_pct": 29.5
         },
         {
           "ticker": "IBM",
           "name": "IBM",
           "shares": 11,
           "buy_krw": 4967748,
-          "eval_krw": 4662559,
-          "pnl_pct": -6.14,
+          "eval_krw": 4707565,
+          "pnl_pct": -5.24,
           "entry_date": null,
-          "last_price_usd": 281.79,
-          "weight_pct": 6.8
+          "last_price_usd": 284.51,
+          "weight_pct": 7.1
         },
         {
           "ticker": "TER",
           "name": "테라다인",
           "shares": 12,
           "buy_krw": 7962257,
-          "eval_krw": 4116573,
-          "pnl_pct": -48.3,
+          "eval_krw": 3976682,
+          "pnl_pct": -50.06,
           "entry_date": null,
-          "last_price_usd": 228.06,
+          "last_price_usd": 220.31,
           "weight_pct": 6
         },
         {
@@ -70,10 +70,10 @@ window.REAL_ACCOUNTS_DATA = {
           "name": "KLA",
           "shares": 15,
           "buy_krw": 6513261,
-          "eval_krw": 3198533,
-          "pnl_pct": -50.89,
+          "eval_krw": 3145961,
+          "pnl_pct": -51.7,
           "entry_date": null,
-          "last_price_usd": 141.76,
+          "last_price_usd": 139.43,
           "weight_pct": 4.7
         },
         {
@@ -81,10 +81,10 @@ window.REAL_ACCOUNTS_DATA = {
           "name": "어플라이드 머티어리얼즈",
           "shares": 4,
           "buy_krw": 4314136,
-          "eval_krw": 1829050,
-          "pnl_pct": -57.6,
+          "eval_krw": 1793250,
+          "pnl_pct": -58.43,
           "entry_date": null,
-          "last_price_usd": 303.99,
+          "last_price_usd": 298.04,
           "weight_pct": 2.7
         },
         {
@@ -92,10 +92,10 @@ window.REAL_ACCOUNTS_DATA = {
           "name": "인텔",
           "shares": 10,
           "buy_krw": 2117011,
-          "eval_krw": 879051,
-          "pnl_pct": -58.48,
+          "eval_krw": 864912,
+          "pnl_pct": -59.14,
           "entry_date": null,
-          "last_price_usd": 58.44,
+          "last_price_usd": 57.5,
           "weight_pct": 1.3
         }
       ]
@@ -117,5 +117,5 @@ window.REAL_ACCOUNTS_DATA = {
       "holdings": []
     }
   },
-  "generated": "2026-12-29"
+  "generated": "2026-12-30"
 };
